@@ -2,8 +2,8 @@
  * Author: Nikolay Dvurechensky
  * Site: https://dvurechensky.pro/
  * Gmail: dvurechenskysoft@gmail.com
- * Last Updated: 28 ноября 2026 11:59:31
- * Version: 1.0.237
+ * Last Updated: 29 ноября 2026 06:52:13
+ * Version: 1.0.238
  */
 
 namespace Root.Tool_UI

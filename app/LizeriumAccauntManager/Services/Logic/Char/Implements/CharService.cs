@@ -2,8 +2,8 @@
  * Author: Nikolay Dvurechensky
  * Site: https://dvurechensky.pro/
  * Gmail: dvurechenskysoft@gmail.com
- * Last Updated: 01 декабря 2026 13:18:49
- * Version: 1.0.240
+ * Last Updated: 02 декабря 2026 06:52:16
+ * Version: 1.0.241
  */
 
 using Root.Components;

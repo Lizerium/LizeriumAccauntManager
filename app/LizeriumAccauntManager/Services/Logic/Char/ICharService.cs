@@ -2,8 +2,8 @@
  * Author: Nikolay Dvurechensky
  * Site: https://dvurechensky.pro/
  * Gmail: dvurechenskysoft@gmail.com
- * Last Updated: 13 декабря 2026 06:52:14
- * Version: 1.0.251
+ * Last Updated: 14 декабря 2026 06:52:11
+ * Version: 1.0.252
  */
 
 using System.Threading.Tasks;

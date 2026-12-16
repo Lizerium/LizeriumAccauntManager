@@ -2,8 +2,8 @@
  * Author: Nikolay Dvurechensky
  * Site: https://dvurechensky.pro/
  * Gmail: dvurechenskysoft@gmail.com
- * Last Updated: 15 декабря 2026 10:21:39
- * Version: 1.0.253
+ * Last Updated: 16 декабря 2026 06:52:15
+ * Version: 1.0.254
  */
 
 namespace Root.Components

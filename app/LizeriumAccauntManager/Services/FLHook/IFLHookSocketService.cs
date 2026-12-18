@@ -2,8 +2,8 @@
  * Author: Nikolay Dvurechensky
  * Site: https://dvurechensky.pro/
  * Gmail: dvurechenskysoft@gmail.com
- * Last Updated: 17 декабря 2026 06:52:11
- * Version: 1.0.255
+ * Last Updated: 18 декабря 2026 06:52:13
+ * Version: 1.0.256
  */
 
 using static Root.Services.FLHookSocketService;

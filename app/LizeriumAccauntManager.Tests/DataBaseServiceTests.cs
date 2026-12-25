@@ -2,8 +2,8 @@
  * Author: Nikolay Dvurechensky
  * Site: https://dvurechensky.pro/
  * Gmail: dvurechenskysoft@gmail.com
- * Last Updated: 24 декабря 2026 06:52:11
- * Version: 1.0.262
+ * Last Updated: 25 декабря 2026 06:52:15
+ * Version: 1.0.263
  */
 
 using Dapper;
